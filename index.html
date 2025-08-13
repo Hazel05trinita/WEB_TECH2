@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="Online Scholarship Application Form">
+  <meta name="keywords" content="Scholarship, Application, Form, Education">
+  <meta name="author" content="Your Name">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scholarship Application</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #7aa3c7;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #333;
+    }
+
+    form {
+      max-width: 700px;
+      margin: auto;
+      padding: 20px;
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    fieldset {
+      border: 1px solid #ccc;
+      padding: 15px;
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      box-sizing: border-box;
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: space-between;
+    }
+
+    progress {
+      width: 100%;
+      height: 20px;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Scholarship Application Form</h1>
+
+  <!-- Scholarship application form starts here -->
+  <form action="/serverlogic" method="post" enctype="multipart/form-data">
+
+    <fieldset>
+      <legend>Personal Information</legend>
+
+      <label for="fullname">Full Name:</label>
+      <input type="text" id="fullname" name="fullname" required placeholder="Enter your full name" autofocus>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required placeholder="example@domain.com">
+
+      <label for="phone">Phone Number:</label>
+      <input type="tel" id="phone" name="phone" required pattern="[0-9]{10}" placeholder="10-digit phone number">
+
+      <label for="dob">Date of Birth:</label>
+      <input type="date" id="dob" name="dob" required>
+
+      <label for="password">Create Password:</label>
+      <input type="password" id="password" name="password" required minlength="6" maxlength="12">
+
+      <label for="search">Search Your College:</label>
+      <input type="search" id="search" name="search" placeholder="Search College..." required>
+
+    </fieldset>
+
+    <fieldset>
+      <legend>Academic Information</legend>
+
+      <label for="grade">Current Grade (%):</label>
+      <input type="number" id="grade" name="grade" required min="0" max="100" placeholder="Enter percentage">
+
+      <label for="website">Portfolio URL:</label>
+      <input type="url" id="website" name="website" required placeholder="https://your-portfolio.com">
+
+      <label for="branch">Select Branch:</label>
+      <select id="branch" name="branch" required>
+        <option value="">--Select Branch--</option>
+        <option value="cse">Computer Science</option>
+        <option value="ece">Electronics</option>
+        <option value="mech">Mechanical</option>
+        <option value="civil">Civil</option>
+        <option value="bio">Biotechnology</option>
+      </select>
+
+      <label for="resume">Upload Resume:</label>
+      <input type="file" id="resume" name="resume" required accept=".pdf,.doc,.docx">
+
+      <label>Preferred Mode of Study:</label>
+      <input type="radio" id="online" name="mode" value="online" required>
+      <label for="online">Online</label>
+      <input type="radio" id="offline" name="mode" value="offline">
+      <label for="offline">Offline</label>
+
+      <label>Scholarship Category:</label>
+      <input type="checkbox" id="merit" name="category_merit" value="Merit">
+      <label for="merit">Merit-Based</label>
+      <input type="checkbox" id="sports" name="category_sports" value="Sports">
+      <label for="sports">Sports</label>
+      <input type="checkbox" id="need" name="category_need" value="Need">
+      <label for="need">Need-Based</label>
+      <input type="checkbox" id="other" name="category_other" value="Other">
+      <label for="other">Other</label>
+
+    </fieldset>
+
+    <fieldset>
+      <legend>Additional Information</legend>
+
+      <label for="about">Why do you deserve this scholarship?</label>
+      <textarea id="about" name="about" rows="5" required placeholder="Write briefly..."></textarea>
+
+      <label>Application Progress:</label>
+      <progress value="70" max="100"></progress>
+    </fieldset>
+
+    <div class="buttons">
+      <input type="submit" value="Submit Application">
+      <input type="reset" value="Reset Form">
+    </div>
+
+  </form>
+
+</body>
+
+</html>
